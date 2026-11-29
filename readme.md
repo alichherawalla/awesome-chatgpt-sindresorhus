@@ -71,6 +71,7 @@
 - [AI Chat](https://www.chatbar.top) - Cross-platform app that provides quick access to chatbots like ChatGPT from the menu bar. (Electron)
 - [ScreenSnapAI](https://screensnap.ai) - Native macOS app to chat about captured screenshots. ($)
 - [QChatGPT](https://github.com/timamus/QChatGPT) - ChatGPT cross-platform client made with the Quasar framework. (Electron)
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Cross-platform app that runs chat, image and video models on your own computer, with an OpenAI-compatible local API. ($ · Electron)
 
 ## Web apps
 
